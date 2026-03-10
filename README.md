@@ -9,7 +9,7 @@ Associated publication: *From Phase Prediction to Phase Design: A ReAct Agent Fr
 ## Setup
 
 ```bash
-conda activate ip
+conda activate 
 pip install -r requirements.txt
 cp .env.template .env
 # Edit .env: set GOOGLE_API_KEY and/or MOONSHOT_API_KEY (see docs/04_react_agent.md in main repo)
